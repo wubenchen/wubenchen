@@ -1,16 +1,16 @@
-## Hi there 👋
+# 吴本尘
 
-<!--
-**wubenchen/wubenchen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+书法家，主攻**小楷、行书、隶书、魏碑**。
 
-Here are some ideas to get you started:
+- 小楷以文徵明《落花诗册》《草堂十志》为纲
+- 行书走二王一路
+- 魏碑以张黑女及北魏墓志为先
+- 也喜欢电影感的 AI 影像与老照片修复
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 书法空间
+
+一个为临帖、查字、集字而作的书法空间：碑帖翻阅、单字查询、集字创作与古诗文库。
+
+规格说明见 [calligraphy-space/SPEC.md](calligraphy-space/SPEC.md)。
+
+> 字帖与字形以碑帖原字为准。
